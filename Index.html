@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- ===== BUSINESS NAME: Change "Spice Darbar" to your restaurant name ===== -->
+  <title>Spice Darbar — Authentic Indian Cuisine</title>
+  <meta name="description" content="Spice Darbar — Where Every Dish Tells a Story. Authentic Indian cuisine blending North Indian classics, South Indian specialties, street food, and fusion dishes." />
+
+  <!-- Preconnect for fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <!-- ===== TYPOGRAPHY: Playfair Display (headings) + DM Sans (body) ===== -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVIGATION BAR
+       ============================================================ -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+
+      <!-- ===== LOGO: Replace text or swap with <img> tag ===== -->
+      <a href="#home" class="nav-logo" aria-label="Spice Darbar Home">
+        <span class="logo-icon" aria-hidden="true">
+          <!-- SVG Mandala / lotus motif -->
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="18" cy="18" r="17" stroke="#E67E22" stroke-width="1.5"/>
+            <circle cx="18" cy="18" r="10" stroke="#E67E22" stroke-width="1"/>
+            <circle cx="18" cy="18" r="3" fill="#E67E22"/>
+            <line x1="18" y1="1" x2="18" y2="8" stroke="#E67E22" stroke-width="1.5"/>
+            <line x1="18" y1="28" x2="18" y2="35" stroke="#E67E22" stroke-width="1.5"/>
+            <line x1="1" y1="18" x2="8" y2="18" stroke="#E67E22" stroke-width="1.5"/>
+            <line x1="28" y1="18" x2="35" y2="18" stroke="#E67E22" stroke-width="1.5"/>
+            <line x1="6.2" y1="6.2" x2="11.3" y2="11.3" stroke="#E67E22" stroke-width="1.2"/>
+            <line x1="24.7" y1="24.7" x2="29.8" y2="29.8" stroke="#E67E22" stroke-width="1.2"/>
+            <line x1="29.8" y1="6.2" x2="24.7" y2="11.3" stroke="#E67E22" stroke-width="1.2"/>
+            <line x1="11.3" y1="24.7" x2="6.2" y2="29.8" stroke="#E67E22" stroke-width="1.2"/>
+          </svg>
+        </span>
+        <span class="logo-text">Spice <span class="logo-accent">Darbar</span></span>
+      </a>
+
+      <!-- Desktop navigation links -->
+      <ul class="nav-links" id="navLinks" role="list">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#cuisine" class="nav-link">Menu</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#dishes" class="nav-link">Gallery</a></li>
+        <li><a href="#reservations" class="nav-link">Reservations</a></li>
+      </ul>
+
+      <!-- CTA + Hamburger -->
+      <div class="nav-actions">
+        <a href="#reservations" class="btn btn-primary btn-sm">Book a Table</a>
+        <!-- Mobile hamburger -->
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile overlay menu -->
+    <div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+      <ul class="mobile-nav-links" role="list">
+        <li><a href="#home" class="mobile-link">Home</a></li>
+        <li><a href="#cuisine" class="mobile-link">Menu</a></li>
+        <li><a href="#about" class="mobile-link">About</a></li>
+        <li><a href="#dishes" class="mobile-link">Gallery</a></li>
+        <li><a href="#reservations" class="mobile-link">Reservations</a></li>
+        <li><a href="#reservations" class="btn btn-primary mobile-cta">Book a Table</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       HERO SECTION
+       ============================================================ -->
+  <section class="hero" id="home" aria-label="Hero">
+
+    <!-- Background: replace background-image URL in CSS or add an <img> here -->
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-overlay"></div>
+      <!-- Animated decorative circles -->
+      <div class="hero-circle hero-circle-1"></div>
+      <div class="hero-circle hero-circle-2"></div>
+      <div class="hero-particles" id="heroParticles" aria-hidden="true"></div>
+    </div>
+
+    <div class="hero-content container">
+      <div class="hero-text">
+        <!-- ===== HERO EYEBROW: Small label above headline ===== -->
+        <span class="eyebrow hero-eyebrow">Authentic &bull; Fresh &bull; Crafted</span>
+
+        <!-- ===== HERO HEADLINE: Main bold statement ===== -->
+        <h1 class="hero-h1">
+          Where Every Dish<br />
+          <em>Tells a Story</em>
+        </h1>
+
+        <!-- ===== HERO DESCRIPTION: 2–3 line brand description ===== -->
+        <p class="hero-desc">
+          A vibrant celebration of India's culinary heritage — from comforting
+          North Indian classics to bold South Indian flavors, crafted with
+          fresh ingredients and authentic spices.
+        </p>
+
+        <!-- CTA Buttons -->
+        <div class="hero-cta-group">
+          <a href="#reservations" class="btn btn-primary btn-lg">
+            <span>Reserve a Table</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="#cuisine" class="btn btn-ghost btn-lg">
+            <span>Explore Menu</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Hero decorative food image frame -->
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-image-frame">
+          <!-- Replace src with actual food image. Using gradient placeholder -->
+          <div class="hero-image-placeholder">
+            <div class="food-icon-large">🍛</div>
+            <div class="food-rings">
+              <div class="ring ring-1"></div>
+              <div class="ring ring-2"></div>
+              <div class="ring ring-3"></div>
+            </div>
+          </div>
+          <!-- Floating badge cards -->
+          <div class="float-badge badge-rating">
+            <span class="badge-star">★</span>
+            <div>
+              <strong>4.8 Rating</strong>
+              <small>50K+ Guests</small>
+            </div>
+          </div>
+          <div class="float-badge badge-dish">
+            <span class="badge-emoji">🌿</span>
+            <div>
+              <strong>Fresh Daily</strong>
+              <small>Farm to Table</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <a href="#trust" class="scroll-indicator" aria-label="Scroll down">
+      <span class="scroll-text">Scroll</span>
+      <div class="scroll-arrow">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M9 3v12M4 11l5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+    </a>
+  </section>
+
+  <!-- ============================================================
+       TRUST / STATS SECTION
+       ============================================================ -->
+  <section class="trust-strip" id="trust" aria-label="Trust indicators">
+    <div class="container">
+      <div class="trust-grid">
+        <!-- ===== STATS: Update numbers and labels ===== -->
+        <div class="trust-stat reveal-item">
+          <span class="stat-number" data-target="10">0</span>
+          <span class="stat-suffix">+</span>
+          <p class="stat-label">Years of Culinary Excellence</p>
+        </div>
+        <div class="trust-divider" aria-hidden="true"></div>
+        <div class="trust-stat reveal-item">
+          <span class="stat-number" data-target="200">0</span>
+          <span class="stat-suffix">+</span>
+          <p class="stat-label">Dishes on the Menu</p>
+        </div>
+        <div class="trust-divider" aria-hidden="true"></div>
+        <div class="trust-stat reveal-item">
+          <span class="stat-number" data-target="50">0</span>
+          <span class="stat-suffix">K+</span>
+          <p class="stat-label">Happy Guests Served</p>
+        </div>
+        <div class="trust-divider" aria-hidden="true"></div>
+        <div class="trust-stat reveal-item">
+          <span class="stat-number" data-target="4.8" data-decimal="true">0</span>
+          <span class="stat-suffix">★</span>
+          <p class="stat-label">Average Guest Rating</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CUISINE OVERVIEW (Services / Menu Categories)
+       ============================================================ -->
+  <section class="cuisine-section" id="cuisine" aria-label="Cuisine categories">
+    <div class="container">
+
+      <div class="section-header reveal-item">
+        <span class="eyebrow">Our Menu</span>
+        <h2 class="section-title">A Journey Across<br /><em>India's Flavors</em></h2>
+        <p class="section-desc">
+          From the rich gravies of the North to the tangy chutneys of the South,
+          every dish is a passport to a different corner of India.
+        </p>
+      </div>
+
+      <!-- Cuisine category cards grid -->
+      <div class="cuisine-grid">
+
+        <!-- ===== CUISINE CARDS: Update name, description, emoji ===== -->
+        <div class="cuisine-card reveal-item" style="--card-delay: 0ms">
+          <div class="cuisine-card-bg" style="--card-color: #c0620e;"></div>
+          <div class="cuisine-card-content">
+            <span class="cuisine-emoji" aria-hidden="true">🫕</span>
+            <div class="cuisine-card-text">
+              <span class="cuisine-tag">Category 01</span>
+              <h3>North Indian Classics</h3>
+              <p>Rich curries, tandoor-fired breads, and aromatic biryanis rooted in Mughal and Punjabi traditions.</p>
+            </div>
+            <a href="#reservations" class="cuisine-link" aria-label="Explore North Indian menu">
+              Explore Menu
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="cuisine-card reveal-item" style="--card-delay: 100ms">
+          <div class="cuisine-card-bg" style="--card-color: #1F7A4C;"></div>
+          <div class="cuisine-card-content">
+            <span class="cuisine-emoji" aria-hidden="true">🥘</span>
+            <div class="cuisine-card-text">
+              <span class="cuisine-tag">Category 02</span>
+              <h3>South Indian Specialties</h3>
+              <p>Crispy dosas, fluffy idlis, fragrant sambar, and coconut-laced curries from Kerala and Tamil Nadu.</p>
+            </div>
+            <a href="#reservations" class="cuisine-link" aria-label="Explore South Indian menu">
+              Explore Menu
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="cuisine-card reveal-item" style="--card-delay: 200ms">
+          <div class="cuisine-card-bg" style="--card-color: #8B2FC9;"></div>
+          <div class="cuisine-card-content">
+            <span class="cuisine-emoji" aria-hidden="true">🌮</span>
+            <div class="cuisine-card-text">
+              <span class="cuisine-tag">Category 03</span>
+              <h3>Street Food &amp; Chaat</h3>
+              <p>Mumbai's pav bhaji, Delhi's aloo chaat, and Kolkata's kathi rolls — bold, street-side energy on your plate.</p>
+            </div>
+            <a href="#reservations" class="cuisine-link" aria-label="Explore Street Food menu">
+              Explore Menu
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="cuisine-card reveal-item" style="--card-delay: 300ms">
+          <div class="cuisine-card-bg" style="--card-color: #b5621b;"></div>
+          <div class="cuisine-card-content">
+            <span class="cuisine-emoji" aria-hidden="true">✨</span>
+            <div class="cuisine-card-text">
+              <span class="cuisine-tag">Category 04</span>
+              <h3>Fusion &amp; Chef Specials</h3>
+              <p>Where Indian spices meet modern plating — signature creations that surprise and delight every palate.</p>
+            </div>
+            <a href="#reservations" class="cuisine-link" aria-label="Explore Fusion menu">
+              Explore Menu
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       ABOUT / FEATURE HIGHLIGHTS
+       ============================================================ -->
+  <section class="features-section" id="about" aria-label="Feature highlights">
+    <div class="container">
+
+      <div class="features-layout">
+
+        <!-- Left: Text block -->
+        <div class="features-text reveal-item">
+          <span class="eyebrow">Why Choose Us</span>
+          <h2 class="section-title">Crafted With Passion,<br /><em>Served With Heart</em></h2>
+          <p class="features-body">
+            At Spice Darbar, every meal is more than food — it's a celebration
+            of culture, tradition, and the joy of sharing. We blend the
+            warmth of Indian hospitality with a contemporary dining experience
+            that keeps guests returning again and again.
+          </p>
+          <a href="#reservations" class="btn btn-primary btn-lg features-cta">
+            <span>Experience It Yourself</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+
+        <!-- Right: Feature cards grid -->
+        <div class="features-grid">
+
+          <!-- ===== FEATURE CARDS: Update icons, titles, descriptions ===== -->
+          <div class="feature-card reveal-item" style="--f-delay: 0ms">
+            <div class="feature-icon" aria-hidden="true">🌿</div>
+            <h4>Farm-Fresh Ingredients</h4>
+            <p>Sourced daily from local farms. Every spice, every vegetable — at its freshest.</p>
+          </div>
+
+          <div class="feature-card reveal-item" style="--f-delay: 80ms">
+            <div class="feature-icon" aria-hidden="true">🔥</div>
+            <h4>Authentic Spice Blends</h4>
+            <p>Our masalas are hand-ground in-house following century-old family recipes.</p>
+          </div>
+
+          <div class="feature-card reveal-item" style="--f-delay: 160ms">
+            <div class="feature-icon" aria-hidden="true">👨‍🍳</div>
+            <h4>Regional Expert Chefs</h4>
+            <p>Each regional menu is curated by chefs who grew up cooking those very dishes.</p>
+          </div>
+
+          <div class="feature-card reveal-item" style="--f-delay: 240ms">
+            <div class="feature-icon" aria-hidden="true">🍽️</div>
+            <h4>Dine-In &amp; Catering</h4>
+            <p>Elegant dine-in ambiance or full-service catering for your events and gatherings.</p>
+          </div>
+
+          <div class="feature-card reveal-item" style="--f-delay: 320ms">
+            <div class="feature-icon" aria-hidden="true">🎉</div>
+            <h4>Private Event Hosting</h4>
+            <p>Birthday dinners, corporate lunches, and celebrations tailored to your vision.</p>
+          </div>
+
+          <div class="feature-card reveal-item" style="--f-delay: 400ms">
+            <div class="feature-icon" aria-hidden="true">📦</div>
+            <h4>Takeaway &amp; Delivery</h4>
+            <p>Enjoy restaurant-quality Indian food at home, packed to preserve every flavor.</p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SIGNATURE DISHES SHOWCASE (Portfolio / Gallery)
+       ============================================================ -->
+  <section class="dishes-section" id="dishes" aria-label="Signature dishes">
+    <div class="container">
+
+      <div class="section-header reveal-item">
+        <span class="eyebrow">Signature Dishes</span>
+        <h2 class="section-title">Must-Try Favorites<br /><em>from Our Kitchen</em></h2>
+        <p class="section-desc">
+          Handpicked by our chefs — the dishes that have won hearts and keep guests coming back.
+        </p>
+      </div>
+
+      <!-- Dish cards grid -->
+      <div class="dishes-grid">
+
+        <!-- ===== DISH CARDS: Replace emoji, name, tag, description, price ===== -->
+        <div class="dish-card reveal-item" style="--d-delay: 0ms">
+          <div class="dish-image-wrap">
+            <div class="dish-image-placeholder">🍛</div>
+            <span class="dish-badge">Chef's Special</span>
+          </div>
+          <div class="dish-info">
+            <span class="dish-tag">North Indian</span>
+            <h4 class="dish-name">Dal Makhani</h4>
+            <p class="dish-note">Slow-cooked black lentils in rich tomato-butter gravy</p>
+            <span class="dish-price">₹320</span>
+          </div>
+        </div>
+
+        <div class="dish-card reveal-item" style="--d-delay: 80ms">
+          <div class="dish-image-wrap">
+            <div class="dish-image-placeholder">🫓</div>
+            <span class="dish-badge new-badge">Popular</span>
+          </div>
+          <div class="dish-info">
+            <span class="dish-tag">South Indian</span>
+            <h4 class="dish-name">Masala Dosa</h4>
+            <p class="dish-note">Crispy rice crepe with spiced potato filling and chutneys</p>
+            <span class="dish-price">₹220</span>
+          </div>
+        </div>
+
+        <div class="dish-card reveal-item" style="--d-delay: 160ms">
+          <div class="dish-image-wrap">
+            <div class="dish-image-placeholder">🍖</div>
+          </div>
+          <div class="dish-info">
+            <span class="dish-tag">North Indian</span>
+            <h4 class="dish-name">Butter Chicken</h4>
+            <p class="dish-note">Tender chicken in velvety tomato-cream sauce, tandoor-kissed</p>
+            <span class="dish-price">₹420</span>
+          </div>
+        </div>
+
+        <div class="dish-card reveal-item" style="--d-delay: 240ms">
+          <div class="dish-image-wrap">
+            <div class="dish-image-placeholder">🌮</div>
+            <span class="dish-badge">Fan Favourite</span>
+          </div>
+          <div class="dish-info">
+            <span class="dish-tag">Street Food</span>
+            <h4 class="dish-name">Pav Bhaji</h4>
+            <p class="dish-note">Mumbai's iconic spiced vegetable mash with buttered bread rolls</p>
+            <span class="dish-price">₹180</span>
+          </div>
+        </div>
+
+        <div class="dish-card reveal-item" style="--d-delay: 320ms">
+          <div class="dish-image-wrap">
+            <div class="dish-image-placeholder">🍚</div>
+            <span class="dish-badge">Chef's Special</span>
+          </div>
+          <div class="dish-info">
+            <span class="dish-tag">North Indian</span>
+            <h4 class="dish-name">Dum Biryani</h4>
+            <p class="dish-note">Fragrant aged basmati rice layered with slow-cooked meat &amp; whole spices</p>
+            <span class="dish-price">₹520</span>
+          </div>
+        </div>
+
+        <div class="dish-card reveal-item" style="--d-delay: 400ms">
+          <div class="dish-image-wrap">
+            <div class="dish-image-placeholder">✨</div>
+            <span class="dish-badge new-badge">New</span>
+          </div>
+          <div class="dish-info">
+            <span class="dish-tag">Fusion</span>
+            <h4 class="dish-name">Saffron Risotto</h4>
+            <p class="dish-note">Italian risotto reinvented with kesar, cardamom, and crispy lotus root</p>
+            <span class="dish-price">₹580</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- View full menu CTA -->
+      <div class="dishes-cta reveal-item">
+        <a href="#reservations" class="btn btn-outline btn-lg">
+          <span>View Full Menu</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TESTIMONIALS
+       ============================================================ -->
+  <section class="testimonials-section" id="testimonials" aria-label="Guest testimonials">
+
+    <!-- Mandala watermark background -->
+    <div class="testimonials-bg" aria-hidden="true">
+      <svg class="mandala-watermark" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="200" cy="200" r="190" stroke="white" stroke-width="0.5" opacity="0.15"/>
+        <circle cx="200" cy="200" r="150" stroke="white" stroke-width="0.5" opacity="0.12"/>
+        <circle cx="200" cy="200" r="110" stroke="white" stroke-width="0.5" opacity="0.10"/>
+        <circle cx="200" cy="200" r="70" stroke="white" stroke-width="0.5" opacity="0.12"/>
+        <circle cx="200" cy="200" r="30" stroke="white" stroke-width="0.5" opacity="0.15"/>
+        <line x1="200" y1="10" x2="200" y2="390" stroke="white" stroke-width="0.4" opacity="0.08"/>
+        <line x1="10" y1="200" x2="390" y2="200" stroke="white" stroke-width="0.4" opacity="0.08"/>
+        <line x1="60" y1="60" x2="340" y2="340" stroke="white" stroke-width="0.4" opacity="0.08"/>
+        <line x1="340" y1="60" x2="60" y2="340" stroke="white" stroke-width="0.4" opacity="0.08"/>
+        <line x1="135" y1="10" x2="265" y2="390" stroke="white" stroke-width="0.3" opacity="0.06"/>
+        <line x1="10" y1="135" x2="390" y2="265" stroke="white" stroke-width="0.3" opacity="0.06"/>
+        <line x1="265" y1="10" x2="135" y2="390" stroke="white" stroke-width="0.3" opacity="0.06"/>
+        <line x1="10" y1="265" x2="390" y2="135" stroke="white" stroke-width="0.3" opacity="0.06"/>
+      </svg>
+    </div>
+
+    <div class="container">
+
+      <div class="section-header reveal-item">
+        <span class="eyebrow eyebrow-light">Guest Stories</span>
+        <h2 class="section-title section-title-light">Words From<br /><em>Our Guests</em></h2>
+      </div>
+
+      <!-- Testimonials slider -->
+      <div class="testimonials-slider" id="testimonialsSlider" role="region" aria-label="Testimonials carousel">
+        <div class="testimonials-track" id="testimonialsTrack">
+
+          <!-- ===== TESTIMONIALS: Update quote, name, occasion, rating ===== -->
+          <div class="testimonial-card" role="article">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote class="testimonial-quote">
+              "The Dal Makhani here is the closest thing to home I've tasted outside my mother's kitchen. The ambiance is warm, the service is attentive, and every bite feels like a celebration."
+            </blockquote>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">P</div>
+              <div>
+                <strong class="testimonial-name">Priya Sharma</strong>
+                <span class="testimonial-occasion">Family Dinner</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card" role="article">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote class="testimonial-quote">
+              "We held our entire team's annual dinner here — 30 people, and every single person was impressed. The Dum Biryani and Butter Chicken were absolutely outstanding."
+            </blockquote>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">R</div>
+              <div>
+                <strong class="testimonial-name">Rahul Mehta</strong>
+                <span class="testimonial-occasion">Corporate Event</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card" role="article">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote class="testimonial-quote">
+              "As a tourist, I was looking for authentic Indian food and not just 'tourist Indian' food. Spice Darbar delivered beyond expectations — the Masala Dosa changed my life!"
+            </blockquote>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">S</div>
+              <div>
+                <strong class="testimonial-name">Sophie Laurent</strong>
+                <span class="testimonial-occasion">Visiting Tourist</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card" role="article">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote class="testimonial-quote">
+              "The Saffron Risotto fusion dish was a revelation — Indian spices in an Italian frame, done with such elegance. The chef is genuinely creative and talented."
+            </blockquote>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">A</div>
+              <div>
+                <strong class="testimonial-name">Arjun Nair</strong>
+                <span class="testimonial-occasion">Food Blogger</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card" role="article">
+            <div class="testimonial-stars" aria-label="4 out of 5 stars">★★★★★</div>
+            <blockquote class="testimonial-quote">
+              "Perfect for date nights. The lighting, the music, the service — everything felt luxurious without being pretentious. We'll absolutely be back for every special occasion."
+            </blockquote>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">M</div>
+              <div>
+                <strong class="testimonial-name">Meera &amp; Varun</strong>
+                <span class="testimonial-occasion">Date Night</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Slider controls -->
+        <div class="slider-controls" role="group" aria-label="Slider navigation">
+          <button class="slider-btn slider-prev" id="sliderPrev" aria-label="Previous testimonial">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M13 4l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="slider-dots" id="sliderDots" role="tablist" aria-label="Testimonial indicators"></div>
+          <button class="slider-btn slider-next" id="sliderNext" aria-label="Next testimonial">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M7 4l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       RESERVATION CTA SECTION
+       ============================================================ -->
+  <section class="reservation-section" id="reservations" aria-label="Make a reservation">
+    <div class="reservation-bg" aria-hidden="true">
+      <div class="reservation-gradient"></div>
+    </div>
+    <div class="container">
+      <div class="reservation-layout">
+
+        <!-- Left: Heading block -->
+        <div class="reservation-text reveal-item">
+          <span class="eyebrow eyebrow-light">Reserve a Table</span>
+          <h2 class="section-title section-title-light">
+            Your Table<br /><em>Awaits You</em>
+          </h2>
+          <p class="reservation-desc">
+            Join us for an unforgettable dining experience. Book your table in
+            seconds — we'll take care of the rest.
+          </p>
+          <div class="reservation-contact">
+            <!-- ===== CONTACT: Update phone number ===== -->
+            <a href="tel:+911234567890" class="contact-link">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3 3h4l1.5 4-2 1.2a10 10 0 004.3 4.3L12 10.5l4 1.5v4a1 1 0 01-1 1C6.2 17 1 11.8 1 4a1 1 0 011-1z" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>
+              Or call: +91 12345 67890
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Booking form -->
+        <div class="reservation-form-wrap reveal-item">
+          <form class="reservation-form" id="reservationForm" novalidate aria-label="Table reservation form">
+            <div class="form-row">
+              <!-- ===== FORM: All labels and inputs can be customized ===== -->
+              <div class="form-group">
+                <label for="guestName">Your Name</label>
+                <input type="text" id="guestName" name="name" placeholder="Full name" autocomplete="name" required />
+              </div>
+              <div class="form-group">
+                <label for="guestPhone">Phone Number</label>
+                <input type="tel" id="guestPhone" name="phone" placeholder="+91 XXXXX XXXXX" autocomplete="tel" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="guestDate">Date</label>
+                <input type="date" id="guestDate" name="date" required />
+              </div>
+              <div class="form-group">
+                <label for="guestTime">Time</label>
+                <select id="guestTime" name="time" required>
+                  <option value="" disabled selected>Select time</option>
+                  <option>12:00 PM</option>
+                  <option>12:30 PM</option>
+                  <option>1:00 PM</option>
+                  <option>1:30 PM</option>
+                  <option>7:00 PM</option>
+                  <option>7:30 PM</option>
+                  <option>8:00 PM</option>
+                  <option>8:30 PM</option>
+                  <option>9:00 PM</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="guestCount">Number of Guests</label>
+                <select id="guestCount" name="guests" required>
+                  <option value="" disabled selected>Select guests</option>
+                  <option>1 Guest</option>
+                  <option>2 Guests</option>
+                  <option>3 Guests</option>
+                  <option>4 Guests</option>
+                  <option>5 Guests</option>
+                  <option>6+ Guests</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="guestOccasion">Occasion (optional)</label>
+                <select id="guestOccasion" name="occasion">
+                  <option value="">Select occasion</option>
+                  <option>Birthday</option>
+                  <option>Anniversary</option>
+                  <option>Business Dinner</option>
+                  <option>Date Night</option>
+                  <option>Family Gathering</option>
+                  <option>Other</option>
+                </select>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg btn-full form-submit">
+              <span>Confirm Reservation</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <!-- Form success message (hidden by default) -->
+            <div class="form-success" id="formSuccess" role="alert" aria-live="polite" hidden>
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" stroke="#1F7A4C" stroke-width="1.5"/><path d="M6 10l3 3 5-5" stroke="#1F7A4C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Table reserved! We'll confirm via phone shortly.
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer" id="footer" role="contentinfo">
+    <div class="footer-main">
+      <div class="container">
+        <div class="footer-grid">
+
+          <!-- Col 1: Brand -->
+          <div class="footer-col footer-brand">
+            <a href="#home" class="nav-logo footer-logo" aria-label="Spice Darbar Home">
+              <span class="logo-icon" aria-hidden="true">
+                <svg width="32" height="32" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="18" cy="18" r="17" stroke="#E67E22" stroke-width="1.5"/><circle cx="18" cy="18" r="10" stroke="#E67E22" stroke-width="1"/><circle cx="18" cy="18" r="3" fill="#E67E22"/><line x1="18" y1="1" x2="18" y2="8" stroke="#E67E22" stroke-width="1.5"/><line x1="18" y1="28" x2="18" y2="35" stroke="#E67E22" stroke-width="1.5"/><line x1="1" y1="18" x2="8" y2="18" stroke="#E67E22" stroke-width="1.5"/><line x1="28" y1="18" x2="35" y2="18" stroke="#E67E22" stroke-width="1.5"/><line x1="6.2" y1="6.2" x2="11.3" y2="11.3" stroke="#E67E22" stroke-width="1.2"/><line x1="24.7" y1="24.7" x2="29.8" y2="29.8" stroke="#E67E22" stroke-width="1.2"/><line x1="29.8" y1="6.2" x2="24.7" y2="11.3" stroke="#E67E22" stroke-width="1.2"/><line x1="11.3" y1="24.7" x2="6.2" y2="29.8" stroke="#E67E22" stroke-width="1.2"/></svg>
+              </span>
+              <span class="logo-text">Spice <span class="logo-accent">Darbar</span></span>
+            </a>
+            <p class="footer-tagline">
+              Where every dish tells a story.<br />
+              Authentic Indian cuisine, served with heart.
+            </p>
+            <!-- Social links -->
+            <div class="social-links" aria-label="Social media links">
+              <!-- ===== SOCIAL: Update href with actual social profile URLs ===== -->
+              <a href="#" class="social-link" aria-label="Instagram">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+              </a>
+              <a href="#" class="social-link" aria-label="Facebook">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+              </a>
+              <a href="#" class="social-link" aria-label="Google Maps">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.9-3.1-7-7-7z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="9" r="2.5" stroke="currentColor" stroke-width="1.8"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Col 2: Quick Links -->
+          <div class="footer-col">
+            <h5 class="footer-heading">Quick Links</h5>
+            <ul class="footer-links" role="list">
+              <li><a href="#home">Home</a></li>
+              <li><a href="#cuisine">Menu</a></li>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#dishes">Gallery</a></li>
+              <li><a href="#reservations">Reservations</a></li>
+              <li><a href="#reservations">Private Events</a></li>
+            </ul>
+          </div>
+
+          <!-- Col 3: Contact Info -->
+          <div class="footer-col">
+            <h5 class="footer-heading">Contact Us</h5>
+            <ul class="footer-contact" role="list">
+              <!-- ===== CONTACT INFO: Update address, phone, email, hours ===== -->
+              <li>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.9-3.1-7-7-7z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="9" r="2.5" stroke="currentColor" stroke-width="1.8"/></svg>
+                <span>123 Spice Lane, Foodie Nagar,<br />Mumbai - 400001</span>
+              </li>
+              <li>
+                <svg width="14" height="14" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3 3h4l1.5 4-2 1.2a10 10 0 004.3 4.3L12 10.5l4 1.5v4a1 1 0 01-1 1C6.2 17 1 11.8 1 4a1 1 0 011-1z" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>
+                <a href="tel:+911234567890">+91 12345 67890</a>
+              </li>
+              <li>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M2 7l10 7 10-7" stroke="currentColor" stroke-width="1.8"/></svg>
+                <a href="mailto:hello@spicedarbar.com">hello@spicedarbar.com</a>
+              </li>
+              <li>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.8"/><path d="M12 6v6l4 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                <span>Mon–Sun: 12 PM – 11 PM</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Col 4: Map placeholder -->
+          <div class="footer-col">
+            <h5 class="footer-heading">Find Us</h5>
+            <!-- Replace this with actual Google Maps embed iframe -->
+            <div class="footer-map-placeholder" aria-label="Restaurant location map placeholder">
+              <div class="map-inner">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.9-3.1-7-7-7z" stroke="#E67E22" stroke-width="1.8"/><circle cx="12" cy="9" r="2.5" stroke="#E67E22" stroke-width="1.8"/></svg>
+                <p>Spice Lane, Mumbai</p>
+                <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="map-directions">Get Directions →</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer bottom bar -->
+    <div class="footer-bottom">
+      <div class="container">
+        <p class="footer-copy">
+          <!-- ===== COPYRIGHT: Update year and business name ===== -->
+          &copy; 2024 Spice Darbar. All rights reserved.
+        </p>
+        <p class="footer-love">Crafted with ♥ for food lovers</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to top button -->
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top" hidden>
+    <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M9 15V3M4 8l5-5 5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <!-- Main JavaScript -->
+  <script src="js/script.js"></script>
+</body>
+</html>
